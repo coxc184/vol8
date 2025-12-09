@@ -1,0 +1,154 @@
+ * {cursor: url(https://cur.cursors-4u.net/cursors/cur-11/cur1039.cur), auto !important;} 
+
+
+body{
+
+background-image: url(img/IMG_5578.PNG);
+
+}
+
+#header{
+
+
+color: lch(100% 0.01 296.81);
+font-family: sans-serif;
+ text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+    
+}
+
+#volume8{
+
+    color: hwb(0 100% 0%);
+font-family: sans-serif;
+font-weight: 100;
+color: #ffffff;
+
+
+}
+
+#volume8:hover{
+
+text-decoration: wavy;
+    letter-spacing: 2px;
+    font-size: x-large;
+    color: hsl(218, 48%, 48%);
+
+
+}
+
+
+#num1{
+
+
+
+     font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 30%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+}
+
+#stars{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 60%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+}
+
+#stars2{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 90%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+}
+
+#num2{
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 30%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+}
+
+#num3{
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 30%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+
+}
+
+#num4{
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+width: 30%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+
+}
+
+#num5{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 30%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+}
+
+#num6{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 30%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+}
+
+#num7{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 30%;
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+}
+#song{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+   text-shadow: 2px 2px 5px hsl(218, 48%, 48%);
+
+}
+
+#brown{
+
+
+}
